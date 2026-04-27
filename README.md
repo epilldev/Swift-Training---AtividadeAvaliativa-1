@@ -1,45 +1,74 @@
-# Swift-Training---AtividadeAvaliativa-1
+# Swift-Training
 
-# Atividade de Acompanhamento - Nivelamento
+# 🎮 Exercício - Jogo de Perguntas
 
-Crie um sistema para gerenciar contatos. Neste sistema, teremos as seguintes funcionalidades:
-
-## Funcionalidades
-
-### Cadastro
-- Nome
-- Idade
-- Telefone
-- E-mail
-
-### Listagem
-- Listar todos os contatos e seus respectivos dados
-
-### Alteração
-- Listar o nome dos contatos
-- Selecionar pelo identificador
-- Solicitar os dados:
-  - Nome
-  - Idade
-  - Telefone
-  - E-mail
-
-### Remoção
-- Listar o nome dos contatos
-- Remover pelo identificador
-
-### Finalizar
-- Sair do sistema
+## 📌 Descrição
+Este projeto consiste no desenvolvimento de um jogo de perguntas e respostas, onde o jogador escolhe um tema e responde a um conjunto de questões.
 
 ---
 
-## Regras
+## 🧠 Funcionalidades
 
-- Todos os nomes cadastrados precisam ser **diferentes**:
-  - ❌ Ana e Ana → Não permitido
-  - ✅ Ana Carolina e Ana Lúcia → Permitido
+### 🎯 Seleção de Tema
+Ao iniciar o jogo, o jogador deve selecionar um tema para as perguntas.
 
-- Todas as informações do contato no momento de **cadastro e alteração** devem estar devidamente preenchidas.
+**Exemplos de temas:**
+- História, Física, Geografia e Matemática  
+- Java, Kotlin, Python e Swift  
+- Livros, Filmes, Séries e Documentários  
 
-- Ao **alterar ou remover**, se o usuário informar um identificador inválido:
-  - Deve ser exibida uma mensagem informando que o identificador não é válido em relação aos listados.
+---
+
+### ❓ Perguntas e Respostas
+- Após a escolha do tema, serão feitas **5 perguntas** relacionadas a ele.
+- Cada pergunta possui **4 opções de resposta**, sendo **apenas uma correta**.
+- Após responder:
+  - ✅ Informe se a resposta está correta  
+  - ❌ Caso esteja incorreta, exiba a resposta correta  
+
+---
+
+### 🏆 Pontuação e Repetição
+- Ao final das 5 perguntas:
+  - Mostre a quantidade de respostas **corretas** e **incorretas**
+- Em seguida:
+  - Exiba novamente os temas para reiniciar o jogo  
+
+---
+
+## 🚀 Sugestões de Melhorias (Opcional)
+
+### 🔀 Perguntas Aleatórias
+- Gere perguntas em ordem aleatória a cada execução  
+
+### 📚 Maior Banco de Perguntas
+- Tenha mais de 5 perguntas por tema  
+- Permita maior variedade e repetição controlada  
+
+### 🏅 Ranking
+- Exiba o nome do jogador e sua pontuação final  
+- Utilize um **Dialog** para mostrar o resultado  
+
+### 🎚️ Níveis de Dificuldade
+- Implemente níveis como:
+  - Fácil
+  - Médio
+  - Difícil  
+- Ajustes possíveis:
+  - Número de opções
+  - Tempo para responder
+  - Complexidade das perguntas  
+
+### ⏭️ Opção de Pulo
+- Permita que o jogador pule perguntas  
+- Defina um limite de pulos por jogador  
+
+---
+
+## 🛠️ Objetivo
+Praticar conceitos de lógica de programação, estruturas condicionais, controle de fluxo e interação com o usuário.
+
+---
+
+## 📄 Licença
+Este projeto é apenas para fins educacionais.

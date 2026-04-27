@@ -6,32 +6,40 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXCopyFilesBuildPhase section */
-		57C5C28E2F88442400ACF20E /* CopyFiles */ = {
-			isa = PBXCopyFilesBuildPhase;
-			buildActionMask = 2147483647;
-			dstPath = /usr/share/man/man1/;
-			dstSubfolderSpec = 0;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 1;
-		};
-/* End PBXCopyFilesBuildPhase section */
+/* Begin PBXBuildFile section */
+		57C5C3892F9A8F2700ACF20E /* GrimeSlime-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 57C5C3882F9A8F2700ACF20E /* GrimeSlime-Regular.ttf */; };
+		57C5C39B2F9E687800ACF20E /* perguntas.json in Resources */ = {isa = PBXBuildFile; fileRef = 57C5C39A2F9E686B00ACF20E /* perguntas.json */; };
+/* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		57C5C2902F88442400ACF20E /* AtividadeAvaliativaNivelamento */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = AtividadeAvaliativaNivelamento; sourceTree = BUILT_PRODUCTS_DIR; };
+		57C5C37A2F9A8EA800ACF20E /* JogodasPerguntas.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = JogodasPerguntas.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		57C5C3882F9A8F2700ACF20E /* GrimeSlime-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "GrimeSlime-Regular.ttf"; sourceTree = "<group>"; };
+		57C5C39A2F9E686B00ACF20E /* perguntas.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = perguntas.json; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		57C5C38B2F9A8F3800ACF20E /* Exceptions for "JogodasPerguntas" folder in "JogodasPerguntas" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 57C5C3792F9A8EA800ACF20E /* JogodasPerguntas */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		57C5C2922F88442400ACF20E /* AtividadeAvaliativaNivelamento */ = {
+		57C5C37C2F9A8EA800ACF20E /* JogodasPerguntas */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = AtividadeAvaliativaNivelamento;
+			exceptions = (
+				57C5C38B2F9A8F3800ACF20E /* Exceptions for "JogodasPerguntas" folder in "JogodasPerguntas" target */,
+			);
+			path = JogodasPerguntas;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		57C5C28D2F88442400ACF20E /* Frameworks */ = {
+		57C5C3772F9A8EA800ACF20E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -41,18 +49,20 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		57C5C2872F88442400ACF20E = {
+		57C5C3712F9A8EA800ACF20E = {
 			isa = PBXGroup;
 			children = (
-				57C5C2922F88442400ACF20E /* AtividadeAvaliativaNivelamento */,
-				57C5C2912F88442400ACF20E /* Products */,
+				57C5C39A2F9E686B00ACF20E /* perguntas.json */,
+				57C5C3882F9A8F2700ACF20E /* GrimeSlime-Regular.ttf */,
+				57C5C37C2F9A8EA800ACF20E /* JogodasPerguntas */,
+				57C5C37B2F9A8EA800ACF20E /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		57C5C2912F88442400ACF20E /* Products */ = {
+		57C5C37B2F9A8EA800ACF20E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				57C5C2902F88442400ACF20E /* AtividadeAvaliativaNivelamento */,
+				57C5C37A2F9A8EA800ACF20E /* JogodasPerguntas.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -60,64 +70,76 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		57C5C28F2F88442400ACF20E /* AtividadeAvaliativaNivelamento */ = {
+		57C5C3792F9A8EA800ACF20E /* JogodasPerguntas */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 57C5C2972F88442400ACF20E /* Build configuration list for PBXNativeTarget "AtividadeAvaliativaNivelamento" */;
+			buildConfigurationList = 57C5C3852F9A8EA900ACF20E /* Build configuration list for PBXNativeTarget "JogodasPerguntas" */;
 			buildPhases = (
-				57C5C28C2F88442400ACF20E /* Sources */,
-				57C5C28D2F88442400ACF20E /* Frameworks */,
-				57C5C28E2F88442400ACF20E /* CopyFiles */,
+				57C5C3762F9A8EA800ACF20E /* Sources */,
+				57C5C3772F9A8EA800ACF20E /* Frameworks */,
+				57C5C3782F9A8EA800ACF20E /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				57C5C2922F88442400ACF20E /* AtividadeAvaliativaNivelamento */,
+				57C5C37C2F9A8EA800ACF20E /* JogodasPerguntas */,
 			);
-			name = AtividadeAvaliativaNivelamento;
+			name = JogodasPerguntas;
 			packageProductDependencies = (
 			);
-			productName = AtividadeAvaliativaNivelamento;
-			productReference = 57C5C2902F88442400ACF20E /* AtividadeAvaliativaNivelamento */;
-			productType = "com.apple.product-type.tool";
+			productName = JogodasPerguntas;
+			productReference = 57C5C37A2F9A8EA800ACF20E /* JogodasPerguntas.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		57C5C2882F88442400ACF20E /* Project object */ = {
+		57C5C3722F9A8EA800ACF20E /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2630;
 				LastUpgradeCheck = 2630;
 				TargetAttributes = {
-					57C5C28F2F88442400ACF20E = {
+					57C5C3792F9A8EA800ACF20E = {
 						CreatedOnToolsVersion = 26.3;
 					};
 				};
 			};
-			buildConfigurationList = 57C5C28B2F88442400ACF20E /* Build configuration list for PBXProject "AtividadeAvaliativaNivelamento" */;
+			buildConfigurationList = 57C5C3752F9A8EA800ACF20E /* Build configuration list for PBXProject "JogodasPerguntas" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 57C5C2872F88442400ACF20E;
+			mainGroup = 57C5C3712F9A8EA800ACF20E;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 57C5C2912F88442400ACF20E /* Products */;
+			productRefGroup = 57C5C37B2F9A8EA800ACF20E /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				57C5C28F2F88442400ACF20E /* AtividadeAvaliativaNivelamento */,
+				57C5C3792F9A8EA800ACF20E /* JogodasPerguntas */,
 			);
 		};
 /* End PBXProject section */
 
+/* Begin PBXResourcesBuildPhase section */
+		57C5C3782F9A8EA800ACF20E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				57C5C39B2F9E687800ACF20E /* perguntas.json in Resources */,
+				57C5C3892F9A8F2700ACF20E /* GrimeSlime-Regular.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
 /* Begin PBXSourcesBuildPhase section */
-		57C5C28C2F88442400ACF20E /* Sources */ = {
+		57C5C3762F9A8EA800ACF20E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -127,7 +149,7 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		57C5C2952F88442400ACF20E /* Debug */ = {
+		57C5C3832F9A8EA900ACF20E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -179,18 +201,18 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
-				SDKROOT = macosx;
+				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
 			name = Debug;
 		};
-		57C5C2962F88442400ACF20E /* Release */ = {
+		57C5C3842F9A8EA900ACF20E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -236,59 +258,104 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
-				MACOSX_DEPLOYMENT_TARGET = 26.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
-				SDKROOT = macosx;
+				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
-		57C5C2982F88442400ACF20E /* Debug */ = {
+		57C5C3862F9A8EA900ACF20E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FPB4V88ZY9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JogodasPerguntas/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Capgemini.JogodasPerguntas;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
-		57C5C2992F88442400ACF20E /* Release */ = {
+		57C5C3872F9A8EA900ACF20E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = FPB4V88ZY9;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = JogodasPerguntas/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = Capgemini.JogodasPerguntas;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		57C5C28B2F88442400ACF20E /* Build configuration list for PBXProject "AtividadeAvaliativaNivelamento" */ = {
+		57C5C3752F9A8EA800ACF20E /* Build configuration list for PBXProject "JogodasPerguntas" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				57C5C2952F88442400ACF20E /* Debug */,
-				57C5C2962F88442400ACF20E /* Release */,
+				57C5C3832F9A8EA900ACF20E /* Debug */,
+				57C5C3842F9A8EA900ACF20E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		57C5C2972F88442400ACF20E /* Build configuration list for PBXNativeTarget "AtividadeAvaliativaNivelamento" */ = {
+		57C5C3852F9A8EA900ACF20E /* Build configuration list for PBXNativeTarget "JogodasPerguntas" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				57C5C2982F88442400ACF20E /* Debug */,
-				57C5C2992F88442400ACF20E /* Release */,
+				57C5C3862F9A8EA900ACF20E /* Debug */,
+				57C5C3872F9A8EA900ACF20E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 57C5C2882F88442400ACF20E /* Project object */;
+	rootObject = 57C5C3722F9A8EA800ACF20E /* Project object */;
 }

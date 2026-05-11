@@ -1,45 +1,22 @@
-# Swift-Training---AtividadeAvaliativa-1
+# Organização das Atividades
 
-# Atividade de Acompanhamento - Nivelamento
+Olá!  
 
-Crie um sistema para gerenciar contatos. Neste sistema, teremos as seguintes funcionalidades:
+Organizei o repositório **AtividadeAvaliativa** separando cada atividade em sua respectiva branch, para facilitar a navegação e proporcionar um melhor controle durante a avaliação.  
 
-## Funcionalidades
+## Atividades
 
-### Cadastro
-- Nome
-- Idade
-- Telefone
-- E-mail
+### Primeira atividade — CRUD
+[AtividadeAvaliativa-CRUD](https://github.com/epilldev/Swift-Training---AtividadeAvaliativa-1/tree/AtividadeAvaliativa-CRUD)
 
-### Listagem
-- Listar todos os contatos e seus respectivos dados
+### Segunda atividade — Jogo das Perguntas
+[AtividadeAvaliativa-JogodasPerguntas](https://github.com/epilldev/Swift-Training---AtividadeAvaliativa-1/tree/AtividadeAvaliativa-JogodasPerguntas)
 
-### Alteração
-- Listar o nome dos contatos
-- Selecionar pelo identificador
-- Solicitar os dados:
-  - Nome
-  - Idade
-  - Telefone
-  - E-mail
+### Terceira atividade — ShopMaster
+[AtividadeAvaliativa-ShopMaster](https://github.com/epilldev/Swift-Training---AtividadeAvaliativa-1/tree/AtividadeAvaliativa-ShopMaster)
 
-### Remoção
-- Listar o nome dos contatos
-- Remover pelo identificador
+Basta acessar a branch correspondente para encontrar exatamente a atividade solicitada.  
 
-### Finalizar
-- Sair do sistema
+> ⚠️ A branch `main` permanecerá em constante modificação e evolução ao longo do desenvolvimento.
 
----
-
-## Regras
-
-- Todos os nomes cadastrados precisam ser **diferentes**:
-  - ❌ Ana e Ana → Não permitido
-  - ✅ Ana Carolina e Ana Lúcia → Permitido
-
-- Todas as informações do contato no momento de **cadastro e alteração** devem estar devidamente preenchidas.
-
-- Ao **alterar ou remover**, se o usuário informar um identificador inválido:
-  - Deve ser exibida uma mensagem informando que o identificador não é válido em relação aos listados.
+Obrigado!

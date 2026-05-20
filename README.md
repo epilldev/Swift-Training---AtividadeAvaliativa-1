@@ -2,7 +2,7 @@
 
 Olá!  
 
-Organizei o repositório **AtividadeAvaliativa** separando cada atividade em sua respectiva branch, para facilitar a navegação e proporcionar um melhor controle durante a avaliação.  
+Organizei o repositório **AtividadeAvaliativa** separando cada **atividade de acompanhamento** em sua respectiva branch, para facilitar a navegação e proporcionar um melhor controle durante a avaliação.  
 
 ## Atividades
 
@@ -14,6 +14,9 @@ Organizei o repositório **AtividadeAvaliativa** separando cada atividade em sua
 
 ### Terceira atividade — ShopMaster
 [AtividadeAvaliativa-ShopMaster](https://github.com/epilldev/Swift-Training---AtividadeAvaliativa-1/tree/AtividadeAvaliativa-ShopMaster)
+
+### Quarta atividade — SmartWallet
+[AtividadeAvaliativa-SmartWallet](https://github.com/epilldev/Swift-Training---AtividadeAvaliativa-1/tree/AtividadeAvaliativa-SmartWallet)
 
 Basta acessar a branch correspondente para encontrar exatamente a atividade solicitada.  
 
